@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+node_modules/
+
+*.log
+*.err.log
+
+.vs/
+.vscode/
+
+frontend/covid-dashboard-fe/.vite/
